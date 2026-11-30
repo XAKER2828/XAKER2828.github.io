@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мои ссылки</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: linear-gradient(135deg, #1e1e2f, #12121a);
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+            margin: 0;
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+        .avatar {
+            width: 96px;
+            height: 96px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 16px;
+            border: 2px solid #ffffff;
+        }
+        h1 { font-size: 22px; margin: 0 0 8px; }
+        p { font-size: 15px; color: #b0b0c0; margin: 0 0 28px; text-align: center; max-width: 400px; }
+        .links { width: 100%; max-width: 400px; display: flex; flex-direction: column; gap: 14px; }
+        .btn {
+            display: block;
+            text-align: center;
+            padding: 16px;
+            background: #2b2b40;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: 600;
+            transition: transform 0.15s, background 0.15s;
+        }
+        .btn:hover { background: #3c3c58; transform: translateY(-2px); }
+    </style>
+</head>
+<body>
+    <!-- Ссылка на фото профиля (можно удалить эту строку, если фото не нужно) -->
+    <img src="https://placeholder.com" alt="Аватар" class="avatar">
+    
+    <h1>VGA</h1>
+    <p>Делаю игру Simulator Deada в соло, где главная задача дожить до 100лет!</p>
+
+    <div class="links">
+        <a href="https://discord.gg/X8AmWfzH33" class="btn" target="_blank">Discord сервер</a>
+        <a href="https://dalink.to/xaker_pro2828_" class="btn" target="_blank">Поддержать разработчика</a>
+    </div>
+</body>
+</html>
